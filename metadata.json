@@ -1,0 +1,6 @@
+{
+  "name": "Carepoint Polyclinic Landing & Admin Portal",
+  "description": "A high-end website landing page and real-time operations control portal for Carepoint Polyclinic, Purba Medinipur, West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
